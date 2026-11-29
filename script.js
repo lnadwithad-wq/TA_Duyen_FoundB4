@@ -1191,9 +1191,402 @@ const TYPE_GUIDES = {
    Add future challenges below.
    Toolbox remains independent.
    ===================================================== */
+/* =====================================================
+   CHALLENGE 2 — HOUSE & HOME
+   ===================================================== */
+
+const GRAMMAR_2 = [
+    ["g2-1", "My family ___ (live) here since 2021.", "has lived",
+    "since + mốc bắt đầu; dùng present perfect cho tình trạng còn tiếp diễn.",
+    "How long have you lived in your current home?"],
+
+    ["g2-2", "I ___ (move) here in 2021.", "moved",
+    "in 2021 là mốc quá khứ đã kết thúc → dùng past simple.",
+    "When did your family move into your house?"],
+
+    ["g2-3", "___ you ever ___ (live) in an apartment?", "Have ... lived",
+    "Present perfect hỏi trải nghiệm: Have/Has + S + ever + V3?",
+    "Have you ever lived in an apartment?"],
+
+    ["g2-4", "I have never ___ (see) a house that big.", "seen",
+    "see – saw – seen. Không dùng did + V3 hoặc have + V2.",
+    "Have you ever seen a house with a big garden?"],
+
+    ["g2-5", "By the time I got home, my dad ___ (already / make) dinner.", "had already made",
+    "Past perfect (had + V3) diễn tả hành động xảy ra trước một mốc khác trong quá khứ.",
+    "What had your parents done by the time you got home yesterday?"],
+
+    ["g2-6", "I have ___ (just / clean) my bedroom.", "just cleaned",
+    "just thường đứng giữa have/has và V3 để nói về việc vừa xảy ra.",
+    "What housework have you just done today?"],
+
+    ["g2-7", "We haven’t finished the housework ___. (already / yet)", "yet",
+    "yet thường đứng cuối câu phủ định hoặc câu hỏi trong present perfect.",
+    "Is there any housework you haven't finished yet?"],
+
+    ["g2-8", "She said, “I’ve washed the dishes.”\n\n→ She said she ___ (wash) the dishes.", "had washed",
+    "Lời nói gián tiếp: lùi present perfect (have + V3) thành past perfect (had + V3).",
+    "What did your mom say she had done this morning?"]
+].map(([id, front, answer, rule, application]) => ({
+    id, front, answer, rule, application
+}));
+
+const DECK_B_2 = [
+    ["v2-1", "tường", "wall", "I’d like to paint the walls a lighter color.", "Tôi muốn sơn tường màu sáng hơn."],
+    ["v2-2", "mái nhà", "roof", "We live under the same roof.", "Chúng tôi sống chung dưới một mái nhà."],
+    ["v2-3", "sàn nhà, tầng", "floor", "I usually sweep the floor on weekends.", "Tôi thường quét nhà vào cuối tuần."],
+    ["v2-4", "trần nhà", "ceiling", "The living room has a high ceiling.", "Phòng khách có trần nhà cao."],
+    ["v2-5", "ban công", "balcony", "My apartment has a small balcony.", "Căn hộ của tôi có một ban công nhỏ."],
+    ["v2-6", "hiên nhà", "porch", "We often sit on the porch in the evening.", "Chúng tôi thường ngồi ngoài hiên vào buổi tối."],
+    ["v2-7", "gác mái", "attic", "We keep old boxes in the attic.", "Chúng tôi cất những thùng đồ cũ trên gác mái."],
+    ["v2-8", "tủ quần áo", "wardrobe", "I have a bed, a desk, and a wardrobe.", "Tôi có giường, bàn học và tủ quần áo."],
+    ["v2-9", "tủ hoặc khoang chứa đồ", "closet", "I keep my clothes in the closet.", "Tôi để quần áo trong tủ."],
+    ["v2-10", "đèn đọc sách", "reading lamp", "There is a reading lamp on my desk.", "Có một chiếc đèn đọc sách trên bàn học của tôi."],
+    ["v2-11", "gối tựa", "cushion", "There are colorful cushions on the sofa.", "Có những chiếc gối tựa nhiều màu trên sofa."],
+    ["v2-12", "bếp nấu", "stove", "My mom is cooking soup on the stove.", "Mẹ tôi đang nấu canh trên bếp."],
+    ["v2-13", "nồi có cán", "saucepan", "She heated the milk in a small saucepan.", "Cô ấy hâm nóng sữa trong một chiếc nồi nhỏ."],
+    ["v2-14", "bồn tắm", "bathtub", "Our bathroom has a shower, not a bathtub.", "Phòng tắm nhà tôi có vòi sen chứ không có bồn tắm."],
+    ["v2-15", "việc nhà", "housework", "We share the housework at home.", "Chúng tôi chia sẻ việc nhà với nhau."],
+    ["v2-16", "cảm thấy thoải mái như ở nhà", "feel at home", "My bedroom is where I feel at home.", "Phòng ngủ là nơi tôi cảm thấy thoải mái như ở nhà."]
+].map(([id, front, answer, example, translation]) => ({
+    id, front, answer, example, translation
+}));
+
+const SPEAKING_2 = [
+    ["house-type", "habits",
+    "Do you live in a house or an apartment?",
+    `a house|ə haʊs|n.|một căn nhà (không phải căn hộ)
+an apartment|ən əˈpɑrtmənt|n.|căn hộ
+a quiet neighborhood|ə ˈkwaɪət ˈneɪbɚˌhʊd|NP|khu dân cư yên tĩnh
+a two-story house|ə ˈtuː ˌstɔri haʊs|NP|nhà hai tầng
+an apartment building|ən əˈpɑrtmənt ˈbɪldɪŋ|NP|tòa nhà chung cư
+on the outskirts of town|ɑn ði ˈaʊtˌskɝts əv taʊn|PP|ở vùng ven thị trấn hoặc thành phố`,
+    [
+        ["Gợi ý khung câu", "I live in ... with ..."],
+        ["Câu trả lời mẫu", "I live in a two-story house with my family. It’s in a quiet neighborhood."]
+    ]],
+
+    ["house-describe", "habits",
+    "Can you describe your house or apartment?",
+    `a living room|ə ˈlɪvɪŋ ruːm|n.|phòng khách
+a kitchen|ə ˈkɪtʃən|n.|nhà bếp
+bright|braɪt|adj.|sáng sủa
+cozy|ˈkoʊzi|adj.|ấm cúng
+spacious|ˈspeɪʃəs|adj.|rộng rãi
+a small balcony|ə smɔl ˈbælkəni|NP|ban công nhỏ`,
+    [
+        ["Gợi ý khung câu", "My home is ... . There is/are ... ."],
+        ["Câu trả lời mẫu", "My house is quite small, but it’s bright and cozy. There are two bedrooms, a kitchen and a living room."]
+    ]],
+
+    ["house-most-time", "habits",
+    "Which room do you spend the most time in?",
+    `my bedroom|maɪ ˈbɛdˌruːm|NP|phòng ngủ của tôi
+do my homework|duː maɪ ˈhoʊmˌwɝk|VP|làm bài tập về nhà
+listen to music|ˈlɪsən tə ˈmjuːzɪk|VP|nghe nhạc
+spend most of my time|spɛnd moʊst əv maɪ taɪm|VP|dành phần lớn thời gian của mình
+have some time to myself|hæv səm taɪm tə maɪˈsɛlf|VP|có chút thời gian riêng cho mình
+concentrate better|ˈkɑnsənˌtreɪt ˈbɛtɚ|VP|tập trung tốt hơn`,
+    [
+        ["Gợi ý khung câu", "I spend most of my time in ... because ... ."],
+        ["Câu trả lời mẫu", "I spend most of my time in my bedroom because I do my homework and listen to music there."]
+    ]],
+
+    ["house-favorite-room", "likes",
+    "What is your favorite room in your house? Why?",
+    `the living room|ðə ˈlɪvɪŋ ruːm|NP|phòng khách
+comfortable|ˈkʌmftɚbəl|adj.|thoải mái
+relax on the sofa|rɪˈlæks ɑn ðə ˈsoʊfə|VP|thư giãn trên ghế sofa
+feel at home|fiːl ət hoʊm|VP|cảm thấy thoải mái như ở nhà
+get some peace and quiet|ɡɛt səm piːs ən ˈkwaɪət|VP|có chút yên tĩnh
+have my own space|hæv maɪ oʊn speɪs|VP|có không gian riêng`,
+    [
+        ["Gợi ý khung câu", "My favorite room is ... because ... ."],
+        ["Câu trả lời mẫu", "My favorite room is the living room because it’s cozy. I can relax on the sofa and spend time with my family there."]
+    ]],
+
+    ["house-furniture", "habits",
+    "What furniture do you have in your bedroom?",
+    `a bed|ə bɛd|n.|giường
+a desk|ə dɛsk|n.|bàn học hoặc bàn làm việc
+a wardrobe|ə ˈwɔrˌdroʊb|n.|tủ quần áo
+a bookshelf|ə ˈbʊkˌʃɛlf|n.|giá sách
+a nightstand|ə ˈnaɪtˌstænd|n.|tủ hoặc bàn nhỏ đầu giường
+a chest of drawers|ə tʃɛst əv drɔrz|NP|tủ nhiều ngăn kéo`,
+    [
+        ["Gợi ý khung câu", "I have ... . I keep my ... in/on ... ."],
+        ["Câu trả lời mẫu", "I have a bed, a desk and a wardrobe. I also have a bookshelf next to my desk where I keep my books."]
+    ]],
+
+    ["house-big-small", "preference",
+    "Do you prefer living in a big house or a small house?",
+    `a big house|ə bɪɡ haʊs|NP|nhà lớn
+a small house|ə smɔl haʊs|NP|nhà nhỏ
+easy to clean|ˈiːzi tə kliːn|AdjP|dễ lau dọn
+have plenty of space|hæv ˈplɛnti əv speɪs|VP|có nhiều không gian
+feel more comfortable|fiːl mɔr ˈkʌmftɚbəl|VP|cảm thấy thoải mái hơn
+less housework|lɛs ˈhaʊsˌwɝk|NP|ít việc nhà hơn`,
+    [
+        ["Gợi ý khung câu", "I prefer living in ... because ... ."],
+        ["Câu trả lời mẫu", "I prefer living in a small house because it’s easier to clean. It also feels cozier to me."]
+    ]],
+
+    ["house-change", "opinion",
+    "Is there anything you would like to change about your home?",
+    `a bigger window|ə ˈbɪɡɚ ˈwɪndoʊ|NP|cửa sổ lớn hơn
+paint the walls|peɪnt ðə wɔlz|VP|sơn tường
+get a bigger desk|ɡɛt ə ˈbɪɡɚ dɛsk|VP|có một chiếc bàn lớn hơn
+let in more natural light|lɛt ɪn mɔr ˈnætʃɚəl laɪt|VP|đón thêm ánh sáng tự nhiên
+make my room feel bigger|meɪk maɪ ruːm fiːl ˈbɪɡɚ|VP|làm phòng có cảm giác rộng hơn
+rearrange the furniture|ˌriːəˈreɪndʒ ðə ˈfɝnɪtʃɚ|VP|sắp xếp lại đồ nội thất`,
+    [
+        ["Gợi ý khung câu", "I’d like to ... because ... . / I wish I had ... ."],
+        ["Câu trả lời mẫu", "I’d like to paint my bedroom a lighter color because it looks a little dark. I’d also like to have a bigger window."]
+    ]],
+
+    ["house-get-home", "habits",
+    "What do you usually do when you get home from school or work?",
+    `change my clothes|tʃeɪndʒ maɪ kloʊðz|VP|thay quần áo
+have a snack|hæv ə snæk|VP|ăn nhẹ
+take a shower|teɪk ə ˈʃaʊɚ|VP|tắm vòi sen
+take a short break|teɪk ə ʃɔrt breɪk|VP|nghỉ ngơi một lát
+get changed|ɡɛt tʃeɪndʒd|VP|thay quần áo
+help my parents make dinner|hɛlp maɪ ˈpɛrənts meɪk ˈdɪnɚ|VP|giúp bố mẹ làm bữa tối`,
+    [
+        ["Gợi ý khung câu", "When I get home, I usually ... . Then I ... ."],
+        ["Câu trả lời mẫu", "When I get home from school, I usually change my clothes and have a snack. Then I take a shower and do my homework."]
+    ]],
+
+    ["house-housework", "habits",
+    "Do you help with the housework at home?",
+    `wash the dishes|wɑʃ ðə ˈdɪʃɪz|VP|rửa bát
+sweep the floor|swiːp ðə flɔr|VP|quét nhà
+clean my room|kliːn maɪ ruːm|VP|dọn phòng của mình
+do the laundry|duː ðə ˈlɔndri|VP|giặt quần áo
+take out the trash|teɪk aʊt ðə træʃ|VP|đổ rác
+share the housework|ʃɛr ðə ˈhaʊsˌwɝk|VP|chia sẻ việc nhà`,
+    [
+        ["Gợi ý khung câu", "Yes, I do. I usually ... . / Not very often, but I sometimes ... ."],
+        ["Câu trả lời mẫu", "Yes, I do. I usually wash the dishes after dinner and sweep the floor on weekends. I sometimes do the laundry, too."]
+    ]],
+
+    ["house-future", "opinion",
+    "Would you like to live in a different house in the future? Why or why not?",
+    `a house with a garden|ə haʊs wɪð ə ˈɡɑrdən|NP|nhà có vườn
+live near the city center|lɪv nɪr ðə ˈsɪti ˈsɛntɚ|VP|sống gần trung tâm thành phố
+more space|mɔr speɪs|NP|nhiều không gian hơn
+move into a new home|muːv ˈɪntu ə nuː hoʊm|VP|chuyển đến nhà mới
+have a place of my own|hæv ə pleɪs əv maɪ oʊn|VP|có chỗ ở riêng
+be happy with my current home|bi ˈhæpi wɪð maɪ ˈkɝənt hoʊm|VP|hài lòng với nơi ở hiện tại`,
+    [
+        ["Gợi ý khung câu", "Yes, I would. I’d like to ... because ... . / No, I wouldn’t. I’m happy with ... ."],
+        ["Câu trả lời mẫu", "Yes, I would. I’d like to live in a house with a garden someday because I love plants. I’d also like to have more space."]
+    ]]
+].map(([id, type, question, raw, hints]) => ({
+    id, type, question, hints,
+    words: raw.trim().split("\n").map((line, i) => {
+        const [chunk, ipa, form, meaning] = line.split("|");
+        return { id: `w${i + 1}`, chunk, ipa, form, meaning };
+    })
+}));
+
+
+/* =====================================================
+   CHALLENGE 3 — FAMILY
+   ===================================================== */
+
+const GRAMMAR_3 = [
+    ["g3-1", "My dad cooks very ___. (good)", "well",
+    "good là tính từ; well là trạng từ chỉ cách thức bổ nghĩa cho động từ cooks.",
+    "Who cooks well in your family?"],
+
+    ["g3-2", "My grandma speaks ___. (gentle)", "gently",
+    "Quy tắc chính tả trạng từ: gentle → gently.",
+    "Does anyone in your family speak softly or gently?"],
+
+    ["g3-3", "The children played ___. (happy)", "happily",
+    "Quy tắc chính tả trạng từ: happy → happily (không phải happyly).",
+    "What do you usually do happily with your family?"],
+
+    ["g3-4", "My sister works ___. (hard / hardly: chăm chỉ)", "hard",
+    "hard vừa là tính từ vừa là trạng từ (chăm chỉ); hardly nghĩa là hầu như không.",
+    "Who works the hardest in your family?"],
+
+    ["g3-5", "We eat dinner together. (usually)", "We usually eat dinner together.",
+    "Trạng từ tần suất đứng trước động từ thường.",
+    "What do you usually do with your family in the evening?"],
+
+    ["g3-6", "My parents are busy. (often)", "My parents are often busy.",
+    "Trạng từ tần suất đứng sau động từ to be.",
+    "Are your parents often busy on weekends?"],
+
+    ["g3-7", "We can visit our grandparents on Sunday. (usually)", "We can usually visit our grandparents on Sunday.",
+    "Với modal hoặc trợ động từ, trạng từ tần suất đứng sau trợ động từ đầu tiên.",
+    "When can you usually visit your grandparents?"],
+
+    ["g3-8", "I visit my aunt. (twice a month; đặt ở cuối câu)", "I visit my aunt twice a month.",
+    "Cụm chỉ tần suất (once/twice a week, every day, on weekends) thường đứng cuối câu.",
+    "How often do you visit your relatives?"]
+].map(([id, front, answer, rule, application]) => ({
+    id, front, answer, rule, application
+}));
+
+const DECK_B_3 = [
+    ["v3-1", "bố mẹ", "parents", "My parents are often busy on weekdays.", "Bố mẹ tôi thường bận vào các ngày trong tuần."],
+    ["v3-2", "ông bà", "grandparents", "I visit my grandparents twice a month.", "Tôi thăm ông bà hai lần mỗi tháng."],
+    ["v3-3", "anh chị em họ", "cousin", "I have a lot of cousins who live nearby.", "Tôi có rất nhiều anh chị em họ sống gần đây."],
+    ["v3-4", "cháu gái (con của anh chị em)", "niece", "My niece is starting primary school this year.", "Cháu gái tôi bắt đầu vào tiểu học năm nay."],
+    ["v3-5", "cháu trai (con của anh chị em)", "nephew", "My nephew loves playing soccer.", "Cháu trai tôi rất thích đá bóng."],
+    ["v3-6", "anh/em rể hoặc anh/em trai của vợ/chồng", "brother-in-law", "My brother-in-law is a great cook.", "Anh rể tôi nấu ăn rất ngon."],
+    ["v3-7", "số nhiều của child", "children", "The children played happily in the yard.", "Các em nhỏ chơi vui vẻ ngoài sân."],
+    ["v3-8", "số nhiều của person", "people", "There are four people in my family.", "Có bốn người trong gia đình tôi."],
+    ["v3-9", "số nhiều của wife", "wives", "The husbands and wives sat together.", "Các cặp vợ chồng ngồi cùng nhau."],
+    ["v3-10", "thăm họ hàng", "visit relatives", "We usually visit relatives during Tet.", "Chúng tôi thường đi thăm họ hàng vào dịp Tết."],
+    ["v3-11", "mừng sinh nhật", "celebrate a birthday", "How does your family celebrate a birthday?", "Gia đình bạn thường mừng sinh nhật như thế nào?"],
+    ["v3-12", "tặng quà", "give presents", "We like to give presents on special occasions.", "Chúng tôi thích tặng quà vào những dịp đặc biệt."]
+].map(([id, front, answer, example, translation]) => ({
+    id, front, answer, example, translation
+}));
+
+const SPEAKING_3 = [
+    ["family-size", "habits",
+    "How many people are there in your family?",
+    `my parents|maɪ ˈpɛrənts|NP|bố mẹ tôi
+my mom and dad|maɪ mɑm ən dæd|NP|mẹ và bố tôi
+my younger sister|maɪ ˈjʌŋɡɚ ˈsɪstɚ|NP|em gái tôi
+a family of four|ə ˈfæməli əv fɔr|NP|gia đình có bốn người
+my immediate family|maɪ ɪˈmiːdiət ˈfæməli|NP|gia đình gần gũi nhất (thường gồm bố mẹ, anh chị em, vợ/chồng, con)
+live under the same roof|lɪv ˈʌndɚ ðə seɪm ruːf|VP|sống chung dưới một mái nhà`,
+    [
+        ["Gợi ý khung câu", "There are ... people in my family: ... ."],
+        ["Câu trả lời mẫu", "There are four people in my family: my mom, my dad, my younger sister and me."]
+    ]],
+
+    ["family-siblings", "habits",
+    "Do you have any brothers or sisters?",
+    `an older brother|ən ˈoʊldɚ ˈbrʌðɚ|NP|anh trai
+a younger sister|ə ˈjʌŋɡɚ ˈsɪstɚ|NP|em gái
+an only child|ən ˈoʊnli tʃaɪld|NP|con một
+siblings|ˈsɪblɪŋz|n. pl.|anh chị em ruột
+three years older than me|θriː jɪrz ˈoʊldɚ ðən miː|AdjP|lớn hơn tôi ba tuổi
+get along well|ɡɛt əˈlɔŋ wɛl|VP|hòa thuận`,
+    [
+        ["Gợi ý khung câu", "Yes, I have ... . He/She is ... . / No, I’m ... ."],
+        ["Câu trả lời mẫu", "Yes, I have an older brother. He’s three years older than me, and we get along really well."]
+    ]],
+
+    ["family-members", "habits",
+    "Can you tell me a little about your family members?",
+    `a teacher|ə ˈtiːtʃɚ|n.|giáo viên
+work in an office|wɝk ɪn ən ˈɔfɪs|VP|làm việc tại văn phòng
+kind and funny|kaɪnd ən ˈfʌni|AdjP|tốt bụng và hài hước
+hardworking|ˌhɑrdˈwɝkɪŋ|adj.|chăm chỉ
+easy to talk to|ˈiːzi tə tɔk tuː|AdjP|dễ trò chuyện
+be supportive of me|bi səˈpɔrtɪv əv miː|VP|ủng hộ tôi`,
+    [
+        ["Gợi ý khung câu", "My ... is a/an ... . He/She is ... and ... ."],
+        ["Câu trả lời mẫu", "My mom is a teacher, and my dad works in an office. My brother is still in school. He’s funny and easy to talk to."]
+    ]],
+
+    ["family-big-small", "habits",
+    "Do you have a big family or a small family?",
+    `a big family|ə bɪɡ ˈfæməli|NP|gia đình đông người
+a small family|ə smɔl ˈfæməli|NP|gia đình ít người
+relatives|ˈrɛlətɪvz|n. pl.|họ hàng
+an extended family|ən ɪkˈstɛndɪd ˈfæməli|NP|gia đình mở rộng, gồm họ hàng
+there are just three of us|ðɛr ɑr dʒʌst θriː əv ʌs|clause|nhà tôi chỉ có ba người
+live nearby|lɪv ˌnɪrˈbaɪ|VP|sống gần đây`,
+    [
+        ["Gợi ý khung câu", "I have a ... family. There are ... ."],
+        ["Câu trả lời mẫu", "I have a small family. There are just three of us, but I have a lot of relatives who live nearby."]
+    ]],
+
+    ["family-closest", "likes",
+    "Who are you closest to in your family? Why?",
+    `be close to someone|bi kloʊs tə ˈsʌmˌwʌn|VP|thân thiết với ai đó
+listen to me|ˈlɪsən tə miː|VP|lắng nghe tôi
+help me with my problems|hɛlp miː wɪð maɪ ˈprɑbləmz|VP|giúp tôi giải quyết vấn đề
+have a lot in common|hæv ə lɑt ɪn ˈkɑmən|VP|có nhiều điểm chung
+feel comfortable talking to someone|fiːl ˈkʌmftɚbəl ˈtɔkɪŋ tə ˈsʌmˌwʌn|VP|cảm thấy thoải mái khi trò chuyện với ai
+be there for me|bi ðɛr fɚ miː|VP|luôn ở bên hỗ trợ tôi`,
+    [
+        ["Gợi ý khung câu", "I’m closest to ... because ... ."],
+        ["Câu trả lời mẫu", "I’m closest to my mom because she always listens to me. I feel comfortable talking to her about my problems."]
+    ]],
+
+    ["family-grandparents", "habits",
+    "How often do you visit your grandparents?",
+    `once a week|wʌns ə wiːk|AdvP|mỗi tuần một lần
+twice a month|twaɪs ə mʌnθ|AdvP|mỗi tháng hai lần
+on weekends|ɑn ˈwiːkˌɛndz|PP|vào cuối tuần
+whenever I have time|wɛnˈɛvɚ aɪ hæv taɪm|clause|bất cứ khi nào tôi có thời gian
+live far away|lɪv fɑr əˈweɪ|VP|sống ở xa
+keep in touch|kiːp ɪn tʌtʃ|VP|giữ liên lạc`,
+    [
+        ["Gợi ý khung câu", "I visit them ... because ... . / I don’t visit them very often because ... ."],
+        ["Câu trả lời mẫu", "I visit my grandparents once or twice a month. They live quite close to us, so we often have lunch together."]
+    ]],
+
+    ["family-relatives", "habits",
+    "Do you often spend time with your aunts, uncles and cousins?",
+    `my aunts and uncles|maɪ ænts ən ˈʌŋkəlz|NP|cô, dì, chú, bác, cậu và những người thân có vai vế tương đương
+my cousins|maɪ ˈkʌzənz|NP|anh chị em họ của tôi
+during Tet|ˈdʊrɪŋ tɛt|PP|trong dịp Tết
+a family gathering|ə ˈfæməli ˈɡæðɚɪŋ|NP|buổi họp mặt gia đình
+catch up with each other|kætʃ ʌp wɪð iːtʃ ˈʌðɚ|VP|trò chuyện để cập nhật tình hình của nhau
+live in different cities|lɪv ɪn ˈdɪfrənt ˈsɪtiz|VP|sống ở các thành phố khác nhau`,
+    [
+        ["Gợi ý khung câu", "Yes, quite often. We usually ... . / Not really. We usually only see each other ... ."],
+        ["Câu trả lời mẫu", "Not very often. My relatives live in different cities, so we usually see each other during Tet or at family gatherings."]
+    ]],
+
+    ["family-weekends", "habits",
+    "What do you usually do with your family on weekends?",
+    `have dinner together|hæv ˈdɪnɚ təˈɡɛðɚ|VP|ăn tối cùng nhau
+watch a movie|wɑtʃ ə ˈmuːvi|VP|xem phim
+go shopping|ɡoʊ ˈʃɑpɪŋ|VP|đi mua sắm
+go out for a meal|ɡoʊ aʊt fər ə miːl|VP|ra ngoài ăn một bữa
+spend quality time together|spɛnd ˈkwɑləti taɪm təˈɡɛðɚ|VP|dành thời gian ý nghĩa bên nhau
+go on a day trip|ɡoʊ ɑn ə deɪ trɪp|VP|đi chơi trong ngày`,
+    [
+        ["Gợi ý khung câu", "We usually ... . Sometimes we ... ."],
+        ["Câu trả lời mẫu", "We usually have dinner together and watch a movie at home. Sometimes we go out for a meal on Sunday."]
+    ]],
+
+    ["family-birthdays", "habits",
+    "How does your family usually celebrate birthdays?",
+    `a birthday cake|ə ˈbɝθˌdeɪ keɪk|NP|bánh sinh nhật
+buy presents|baɪ ˈprɛzənts|VP|mua quà
+sing Happy Birthday|sɪŋ ˈhæpi ˈbɝθˌdeɪ|VP|hát bài chúc mừng sinh nhật
+throw a small party|θroʊ ə smɔl ˈpɑrti|VP|tổ chức một bữa tiệc nhỏ
+blow out the candles|bloʊ aʊt ðə ˈkændəlz|VP|thổi tắt nến
+keep the celebration simple|kiːp ðə ˌsɛləˈbreɪʃən ˈsɪmpəl|VP|tổ chức buổi ăn mừng đơn giản`,
+    [
+        ["Gợi ý khung câu", "We usually ... . Then we ... ."],
+        ["Câu trả lời mẫu", "We usually buy a birthday cake and have dinner together. We sing Happy Birthday and take some family photos."]
+    ]],
+
+    ["family-or-friends", "preference",
+    "Do you prefer spending time with your family or your friends? Why?",
+    `spend time with my family|spɛnd taɪm wɪð maɪ ˈfæməli|VP|dành thời gian bên gia đình
+hang out with my friends|hæŋ aʊt wɪð maɪ frɛndz|VP|đi chơi, tụ tập với bạn bè
+have fun together|hæv fʌn təˈɡɛðɚ|VP|vui vẻ cùng nhau
+be myself|bi maɪˈsɛlf|VP|được là chính mình
+have similar interests|hæv ˈsɪmələr ˈɪntrəsts|VP|có sở thích tương tự
+feel more relaxed around them|fiːl mɔr rɪˈlækst əˈraʊnd ðɛm|VP|cảm thấy thư giãn hơn khi ở bên họ`,
+    [
+        ["Gợi ý khung câu", "I prefer spending time with ... because ... . / It depends. When ..., I prefer ... ."],
+        ["Câu trả lời mẫu", "I enjoy spending time with both, but I prefer being with my family when I get tired. I can relax and be myself around them."]
+    ]]
+].map(([id, type, question, raw, hints]) => ({
+    id, type, question, hints,
+    words: raw.trim().split("\n").map((line, i) => {
+        const [chunk, ipa, form, meaning] = line.split("|");
+        return { id: `w${i + 1}`, chunk, ipa, form, meaning };
+    })
+}));
 
 const CHALLENGES = [
-
     {
         id: 1,
         title: "School",
@@ -1202,22 +1595,26 @@ const CHALLENGES = [
         deckC: DECK_C_1,
         deckD: DECK_D_1,
         speaking: SPEAKING_1
-    }
-
-    /*
-    ,{
+    },
+    {
         id: 2,
-        title: "Next topic",
-        grammar: [],
-        deckB: [],
+        title: "House & Home",
+        grammar: GRAMMAR_2,
+        deckB: DECK_B_2,
         deckC: [],
         deckD: [],
-        speaking: []
+        speaking: SPEAKING_2
+    },
+    {
+        id: 3,
+        title: "Family",
+        grammar: GRAMMAR_3,
+        deckB: DECK_B_3,
+        deckC: [],
+        deckD: [],
+        speaking: SPEAKING_3
     }
-    */
-
 ];
-
 
 /* =====================================================
    06. APPLICATION & STORAGE
